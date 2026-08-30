@@ -12,7 +12,7 @@ https://public.tableau.com/app/profile/yash.bhagat2638/viz/HousingAnalytics/Dash
 
 Preview
 
-![Dashboard Screenshot](screenshots/dashboard-overview.png)
+![Dashboard Screenshot](dashboard-overview.png)
 
 ---
 
