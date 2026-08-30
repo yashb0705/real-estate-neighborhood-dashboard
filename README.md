@@ -135,7 +135,7 @@ Correlation coefficient: **0.03** — prices do not consistently increase with s
 
 Correlation with price was **0.04** for square footage and **-0.01** for property age, suggesting price in this dataset is not strongly driven by size or age alone.
 
-> **Note:** This dataset is explicitly synthetic (per its Kaggle source), so variable relationships don't reflect real housing-market dynamics, where factors like school rating and crime rate typically show much stronger correlation with price. The value of this project lies in the database design, SQL querying, and Tableau dashboard-building workflow — the same approach applied to real-world listing data would be expected to surface much stronger, more actionable relationships.
+**Note:** This dataset is explicitly synthetic (per its Kaggle source), so variable relationships don't reflect real housing-market dynamics, where factors like school rating and crime rate typically show much stronger correlation with price. The value of this project lies in the database design, SQL querying, and Tableau dashboard-building workflow — the same approach applied to real-world listing data would be expected to surface much stronger, more actionable relationships.
 
 ---
 
