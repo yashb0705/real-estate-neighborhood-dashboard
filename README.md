@@ -152,14 +152,11 @@ Correlation with price was **0.04** for square footage and **-0.01** for propert
 ## Project Structure
 
 ```
-real-estate-dashboard/
+real-estate-neighborhood-dashboard/
 │
-├── sql/
-│   └── create_tables.sql        # Recreates database schema and imports the data
-│
-├── screenshots/
-│   └── dashboard-overview.png   # Dashboard preview image(s)
-│
+├── create_tables.sql
+├── dashboard-overview.png
+├── usa_housing_data.csv
 └── README.md
 ```
 
