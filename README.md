@@ -195,4 +195,4 @@ This project demonstrates an end-to-end analytics workflow from raw data to an i
 
 **Data Import → MySQL Schema Design → SQL Validation → Tableau Visualization → Tableau Public Hosting**
 
-It showcases relational database design, SQL querying, and dashboard/UX design for data storytelling — skills directly transferable to real-world property, financial, or operational datasets.
+It showcases relational database design, SQL querying, and dashboard/UX design for data storytelling which are skills directly transferable to real-world property, financial, or operational datasets.
