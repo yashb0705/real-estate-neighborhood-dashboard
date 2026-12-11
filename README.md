@@ -24,7 +24,7 @@ This project builds a single relational dataset combining property listing data 
 
 The workflow follows:
 
-**CSV Data → MySQL (schema design, import, cleaning) → SQL Querying → Tableau (visualization & dashboard design) → Tableau Public (hosting)**
+CSV Data → MySQL (schema design, import, cleaning) → SQL Querying → Tableau (visualization & dashboard design) → Tableau Public (hosting)
 
 ---
 
@@ -89,15 +89,15 @@ The cleaned table was then connected to Tableau for visualization.
 
 ## Analytical Approach
 
-### 1. MySQL — Schema Design & Querying
+#1. MySQL — Schema Design & Querying
 MySQL was used as the database layer to structure and store the property dataset. SQL queries were written to validate data integrity and to support filtering and aggregation logic surfaced in the dashboard (e.g. average price by zip code, price by school rating tier).
 
-### 2. Tableau — Dashboard Design & Visualization
+2. Tableau — Dashboard Design & Visualization
 Tableau connected directly to the MySQL database to build the interactive dashboard, including:
 
-- **Dynamic KPI summary cards** — average price, average crime rate, and average school rating, updating live based on filter selections
-- **Custom search and filter controls** — allowing users to narrow properties by zip code, price range, and other attributes
-- **Continuous color-gradient bar charts** — visualizing price relative to property age and square footage
+- Dynamic KPI summary cards — average price, average crime rate, and average school rating, updating live based on filter selections
+- Custom search and filter controls — allowing users to narrow properties by zip code, price range, and other attributes
+- Continuous color-gradient bar charts — visualizing price relative to property age and square footage
 
 ---
 
@@ -141,11 +141,11 @@ Correlation with price was **0.04** for square footage and **-0.01** for propert
 
 ## Dashboard Features
 
-**KPI Summary Cards** — Live-updating average price, crime rate, and school rating based on active filters.
+KPI Summary Cards — Live-updating average price, crime rate, and school rating based on active filters.
 
-**Search & Filter Panel** — Users can narrow the property list by zip code, price range, and other attributes.
+Search & Filter Panel — Users can narrow the property list by zip code, price range, and other attributes.
 
-**Price vs. Age/Size Visualization** — Continuous color-gradient bar charts comparing home values against property age and square footage.
+Price vs. Age/Size Visualization — Continuous color-gradient bar charts comparing home values against property age and square footage.
 
 ---
 
@@ -190,6 +190,6 @@ real-estate-neighborhood-dashboard/
 
 This project demonstrates an end-to-end analytics workflow from raw data to an interactive, shareable dashboard:
 
-**Data Import → MySQL Schema Design → SQL Validation → Tableau Visualization → Tableau Public Hosting**
+Data Import → MySQL Schema Design → SQL Validation → Tableau Visualization → Tableau Public Hosting
 
 It showcases relational database design, SQL querying, and dashboard/UX design for data storytelling which are skills directly transferable to real-world property, financial, or operational datasets.
